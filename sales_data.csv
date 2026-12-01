@@ -1,0 +1,16 @@
+Order_ID,Date,Product,Category,Region,Quantity,Unit_Price,Discount
+101,2026-01-05,Laptop,Electronics,North,2,55000,0.05
+102,2026-01-08,Mouse,Accessories,South,5,800,0.00
+103,2026-01-12,Keyboard,Accessories,East,3,1500,0.10
+104,2026-01-15,Phone,Electronics,West,2,30000,0.05
+105,2026-02-02,Monitor,Electronics,North,1,18000,0.00
+106,2026-02-10,Mouse,Accessories,East,8,800,0.05
+107,2026-02-18,Laptop,Electronics,South,1,55000,0.10
+108,2026-03-03,Keyboard,Accessories,West,4,1500,0.00
+109,2026-03-11,Phone,Electronics,North,3,30000,0.05
+110,2026-03-20,Monitor,Electronics,East,2,18000,0.10
+111,2026-04-04,Mouse,Accessories,South,10,800,0.00
+112,2026-04-09,Laptop,Electronics,West,2,55000,0.05
+113,2026-04-16,Keyboard,Accessories,North,6,1500,0.10
+114,2026-05-01,Phone,Electronics,East,1,30000,0.00
+115,2026-05-14,Monitor,Electronics,South,3,18000,0.05
