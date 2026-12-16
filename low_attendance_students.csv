@@ -1,0 +1,6 @@
+Student_ID,Student_Name,Department,Year,Total_Classes,Classes_Attended,Classes_Missed,Attendance_Percentage
+STU003,Student_3,ECE,2,30,21,9,70.0
+STU011,Student_11,IT,3,30,21,9,70.0
+STU034,Student_34,CSE,1,30,22,8,73.33333333333333
+STU035,Student_35,CSE,3,30,20,10,66.66666666666666
+STU084,Student_84,EE,3,30,21,9,70.0
